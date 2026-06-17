@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack A Squirrel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🐿️ Whack A Squirrel</h1>
+
+    <a href="index.html" class="home-btn">
+        🏠 Back To Home
+    </a>
+
+    <h2>Score: <span id="score">0</span></h2>
+
+    <h2>Time: <span id="time">30</span>s</h2>
+
+    <div class="buttons">
+        <button onclick="startGame()">▶ Start</button>
+        <button onclick="stopGame()">⏸ Stop</button>
+        <button onclick="resetGame()">🔄 Reset</button>
+    </div>
+
+    <div class="grid">
+
+        <div class="hole" onclick="whack(0)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(1)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(2)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(3)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(4)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(5)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(6)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(7)">
+            <div class="mole">🐿️</div>
+        </div>
+
+        <div class="hole" onclick="whack(8)">
+            <div class="mole">🐿️</div>
+        </div>
+
+    </div>
+
+    <h2 id="message"></h2>
+
+</div>
+
+<script src="js/game.js"></script>
+
+<div class="leaves">
+    <span>🍃</span>
+    <span>🍂</span>
+    <span>🍃</span>
+    <span>🍂</span>
+    <span>🍃</span>
+    <span>🍂</span>
+    <span>🍃</span>
+    <span>🍂</span>
+</div>
+
+</body>
+</html>
